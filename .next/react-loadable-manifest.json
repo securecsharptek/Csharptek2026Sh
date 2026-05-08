@@ -1,0 +1,20 @@
+{
+  "components/Layout.js -> ./ScrollToTop": {
+    "id": "components/Layout.js -> ./ScrollToTop",
+    "files": [
+      "static/chunks/components_ScrollToTop_js.js"
+    ]
+  },
+  "pages/blog/index.js -> ../../components/ScrollToTop": {
+    "id": "pages/blog/index.js -> ../../components/ScrollToTop",
+    "files": [
+      "static/chunks/components_ScrollToTop_js.js"
+    ]
+  },
+  "pages/index.js -> ../components/ScrollToTop": {
+    "id": "pages/index.js -> ../components/ScrollToTop",
+    "files": [
+      "static/chunks/components_ScrollToTop_js.js"
+    ]
+  }
+}
